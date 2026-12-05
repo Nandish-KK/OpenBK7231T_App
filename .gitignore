@@ -15,7 +15,7 @@ output/**
 **/*.d
 /custom.mk
 /.vs
-.vscode
+/.vscode/
 recents.json
 node_modules
 Debug*/**
